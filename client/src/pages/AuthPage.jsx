@@ -168,7 +168,7 @@ const AuthPage = () => {
               disabled={loading}
               className="auth-btn-primary"
             >
-              {loading ? <Loading/> : isLogin ? "Sign In" : "Sign Up"}
+              {loading ? <Loading /> : isLogin ? "Sign In" : "Sign Up"}
             </button>
           </form>
         </div>

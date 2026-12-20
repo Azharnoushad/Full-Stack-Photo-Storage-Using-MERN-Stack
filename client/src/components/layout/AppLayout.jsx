@@ -1,10 +1,19 @@
-import React from "react";
+import React, { useState } from "react";
 import { Outlet } from "react-router-dom";
+import Navbar from "./Navbar";
 
-const AppLayout = ({}) => {
+const AppLayout = () => {
+  const [searchQuery, setSearchQuery] = useState("");
+  const [isUploadOpen, setIsUploadOpen] = useState(false);
+  const [isMobileSidebarOpen, setIsMobileSidebarOpen] = useState(false);
   return (
     <div>
-      <p>navbar</p>
+      <Navbar
+        searchQuery={searchQuery}
+        setSearchQuery={setSearchQuery}
+        onUploadClick={() => setIsUploadOpen(true)}
+        onToggleSidebar={() => setIsMobileSidebarOpen(!isMobileSidebarOpen)}
+      />
 
       <p>sidebar</p>
 
